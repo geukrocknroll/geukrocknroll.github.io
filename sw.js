@@ -1,4 +1,4 @@
-const version="geuk-c28230b5322c98", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-BM-KxUhH.js","assets/index-CzE3BwZs.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
+const version="geuk-8a447be1f48dbc", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-BM-KxUhH.js","assets/index-CzE3BwZs.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
 self.addEventListener("install", (e) =>
   e.waitUntil(
     (async () => {
@@ -19,9 +19,12 @@ self.addEventListener("install", (e) =>
 self.addEventListener("activate", (e) =>
   e.waitUntil(
     (async () => {
-      for (const k of await caches.keys())
-        if (k.startsWith("geuk-") && k !== version) await caches.delete(k);
+      const previous = (await caches.keys()).filter(
+        (k) => k.startsWith("geuk-") && k !== version,
+      );
+      for (const k of previous) await caches.delete(k);
       await self.clients.claim();
+      if (!previous.length) return;
       // Older clients have no controllerchange listener. Only reload a window
       // that explicitly opened the update link, never an ongoing game.
       for (const client of await self.clients.matchAll({ type: "window" })) {
