@@ -1,18 +1,16 @@
-const version="geuk-bf3ff859d39a2d", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-ChgCxhnN.css","assets/index-rrLaXeEO.js","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
+const version="geuk-fcd95136d40fee", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-EPPt_jI6.js","assets/index-pqxaSud3.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
 self.addEventListener("install", (e) =>
   e.waitUntil(
     (async () => {
       const cache = await caches.open(version);
       for (let i = 0; i < files.length; i += 24)
         await cache.addAll(
-          files
-            .slice(i, i + 24)
-            .map(
-              (f) =>
-                new Request(new URL(f, self.registration.scope), {
-                  cache: "reload",
-                }),
-            ),
+          files.slice(i, i + 24).map(
+            (f) =>
+              new Request(new URL(f, self.registration.scope), {
+                cache: "reload",
+              }),
+          ),
         );
     })(),
   ),
