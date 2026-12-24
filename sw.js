@@ -1,4 +1,4 @@
-const version="geuk-8a447be1f48dbc", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-BM-KxUhH.js","assets/index-CzE3BwZs.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
+const version="geuk-f6a985419bef98", files=["192.png","512.png","alarm.webp","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-Bi2zGish.js","assets/index-CSaPSO4X.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","bonk.wav","bowl.wav","chase.m4a","chicken.webp","fold.webp","game.webmanifest","gong.wav","guitar.webp","hit.wav","index.html","licenses.txt","live.webp","manager.webp","mok.svg","pop.m4a","resonator.webp","riff.wav","rock.m4a","sky.webp","stage.webp","stamp.wav","sunset.webp"];
 self.addEventListener("install", (e) =>
   e.waitUntil(
     (async () => {
