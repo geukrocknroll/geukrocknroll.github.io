@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<defs>
+<radialGradient id="w" cx=".4" cy=".19" r=".78"><stop stop-color="#ffda7d"/><stop offset=".36" stop-color="#fb9c41"/><stop offset=".75" stop-color="#d65a27"/><stop offset=".94" stop-color="#872b20"/><stop offset="1" stop-color="#c65728"/></radialGradient>
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="#ff85a0"/><stop offset=".6" stop-color="#ef285e"/><stop offset="1" stop-color="#ad184d"/></linearGradient>
+</defs>
+<g stroke="#471e32" stroke-width="8" stroke-linejoin="round">
+<path fill="url(#p)" d="M40 237Q200 186 360 237Q411 287 325 301Q200 327 75 301Q-11 287 40 237Z"/>
+<path d="M27 262Q195 322 373 262" stroke="#ffcd55" fill="none" stroke-width="6"/>
+<path fill="url(#w)" fill-rule="evenodd" d="M115 111Q105 10 200 9Q295 10 285 111ZM153 90H247Q253 44 200 43Q147 44 153 90"/>
+<path fill="url(#w)" d="M200 68C104 68 44 112 44 190C44 301 356 301 356 190C356 112 296 68 200 68Z"/>
+<g fill="none" stroke-linecap="round">
+<path stroke="#a84423" opacity=".55" stroke-width="4" d="M101 108Q180 76 249 97T330 139M59 165Q91 119 159 132T304 148M72 221Q179 286 316 229M88 133Q134 106 212 124M243 127Q276 140 306 133M160 236Q201 255 270 229"/>
+<path stroke="#ffd880" d="M84 189Q200 223 316 189"/>
+<path stroke-width="15" d="M84 184Q200 218 316 184"/>
+<path stroke="#fff4b2" stroke-width="10" d="M99 125Q120 104 151 99M172 94L182 93M150 46L163 37"/>
+</g><g fill="#371329" stroke="none"><circle cx="86" cy="184" r="20"/><circle cx="314" cy="184" r="20"/></g>
+</g></svg>

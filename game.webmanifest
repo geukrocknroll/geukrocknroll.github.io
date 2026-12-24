@@ -1,0 +1,14 @@
+{
+  "name": "극락앤롤 • GeukRock’n’Roll",
+  "short_name": "극락앤롤",
+  "orientation": "landscape",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#46cde7",
+  "background_color": "#46cde7",
+  "icons": [
+    { "src": "192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
