@@ -1,4 +1,4 @@
-const version="geuk-fcd95136d40fee", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-EPPt_jI6.js","assets/index-pqxaSud3.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
+const version="geuk-413f0d9266c8cc", files=["192.png","512.png","assets/black-han-sans-korean-400-normal-BRSjNtUw.woff2","assets/black-han-sans-korean-400-normal-B_VfM2lb.woff","assets/index-BZ4SrInZ.js","assets/index-CBwLqe1n.css","assets/jua-korean-400-normal-Dr8ebh5I.woff","assets/jua-korean-400-normal-WRlc2lCz.woff2","fold.webp","game.webmanifest","hit.wav","index.html","licenses.txt","mok.svg","pop.m4a","rock.m4a","sky.webp","stage.webp"];
 self.addEventListener("install", (e) =>
   e.waitUntil(
     (async () => {
